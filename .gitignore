@@ -1,0 +1,8 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+__pycache__/
+
+# Project directories
+plots/
+test_downloads/
